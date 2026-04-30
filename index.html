@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Универсальный Конвертер</title>
+    <!-- Это связь с будущим файлом стилей -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <h1>Обмен Валют</h1>
+        
+        <!-- Поле для ввода числа -->
+        <input type="number" id="amount" placeholder="Введите сумму">
+
+        <p>Из какой валюты:</p>
+        <select id="fromCurrency">
+            <option value="TJS">Таджикистан (TJS)</option>
+            <option value="UZS">Узбекистан (UZS)</option>
+            <option value="KZT">Казахстан (KZT)</option>
+            <option value="KGS">Кыргызстан (KGS)</option>
+            <option value="USD">Доллар (USD)</option>
+        </select>
+
+        <p>В какую валюту:</p>
+        <select id="toCurrency">
+            <option value="KZT">Казахстан (KZT)</option>
+            <option value="TJS">Таджикистан (TJS)</option>
+            <option value="UZS">Узбекистан (UZS)</option>
+            <option value="KGS">Кыргызстан (KGS)</option>
+            <option value="USD">Доллар (USD)</option>
+        </select>
+
+        <!-- Кнопка, которая будет запускать расчет -->
+        <button onclick="convert()">Обменять</button>
+
+        <!-- Здесь появится результат -->
+        <div id="result">Итог: 0</div>
+    </div>
+
+    <!-- Это связь с будущим файлом скрипта -->
+    <script src="script.js"></script>
+
+</body>
+</html>
